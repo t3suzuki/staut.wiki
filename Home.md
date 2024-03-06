@@ -14,4 +14,9 @@ make -j
 
 # build wiredtiger
 
+# run
+cd staut-YCSB-cpp
+modify ycsb-cpp.py
+python ycsb-cpp.py
+
 </pre>
