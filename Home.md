@@ -19,6 +19,7 @@ cd abt_backup
 make
 
 # build YCSB-cpp
+use "wt" git branch
 cd staut-YCSB-cpp
 git submoudle update --init
 
