@@ -14,6 +14,10 @@ make -j
 
 # build wiredtiger
 
+# build abt backup tools
+cd abt_backup
+make
+
 # run
 cd staut-YCSB-cpp
 modify ycsb-cpp.py
