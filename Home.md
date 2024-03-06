@@ -1,0 +1,17 @@
+Welcome to the staut wiki!
+
+<pre>
+# build argobots
+cd ppopp21-preemption-artifact/argobots
+./build.sh
+
+# build rocksdb
+modify CMakeLists.txt with WITH_ALLOCATE=OFF
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make -j
+
+# build wiredtiger
+
+</pre>
