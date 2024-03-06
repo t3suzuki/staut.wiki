@@ -18,6 +18,10 @@ make -j
 cd abt_backup
 make
 
+# build YCSB-cpp
+cd staut-YCSB-cpp
+git submoudle update --init
+
 # run
 cd staut-YCSB-cpp
 modify ycsb-cpp.py
