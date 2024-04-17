@@ -6,7 +6,7 @@ cd ppopp21-preemption-artifact/argobots
 ./build.sh
 
 # build rocksdb
-modify CMakeLists.txt with WITH_ALLOCATE=OFF
+modify CMakeLists.txt with WITH_FALLOCATE=OFF
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
