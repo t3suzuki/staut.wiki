@@ -13,6 +13,12 @@ cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j
 
 # build wiredtiger
+apply wiredtiger patch
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release -DENABLE_TCMALLOC=0
+make -j
+
 
 # build abt backup tools
 cd abt_backup
